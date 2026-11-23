@@ -1,0 +1,34 @@
+.filter-panel {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  background: #fff;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.filter-label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.filter-control {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  min-width: 200px;
+  transition: border-color 0.2s;
+}
+
+.filter-control:focus {
+  border-color: var(--primary);
+}

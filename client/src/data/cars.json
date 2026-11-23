@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "make": "Toyota",
+    "model": "Camry",
+    "year": 2022,
+    "price": 2800000,
+    "mileage": 35000,
+    "imageUrl": "https://carsweek.ru/upload/resize_cache/iblock/ea7/1200_900_1/4vq82xtlx1tfwtz9qxzr76zxtqqosu11.jpg",
+    "description": "Отличное состояние, один владелец. Полная история обслуживания."
+  },
+  {
+    "id": 2,
+    "make": "BMW",
+    "model": "X5",
+    "year": 2021,
+    "price": 5500000,
+    "mileage": 60000,
+    "imageUrl": "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=400&q=80",
+    "description": "Полная комплектация, обслуживание у официального дилера."
+  },
+  {
+    "id": 3,
+    "make": "Kia",
+    "model": "Rio",
+    "year": 2023,
+    "price": 1800000,
+    "mileage": 12000,
+    "imageUrl": "https://images.unsplash.com/photo-1601362840469-51e4d8d58785?auto=format&fit=crop&w=400&q=80",
+    "description": "Практически новый автомобиль. На гарантии."
+  },
+  {
+    "id": 4,
+    "make": "Toyota",
+    "model": "RAV4",
+    "year": 2020,
+    "price": 3200000,
+    "mileage": 85000,
+    "imageUrl": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=400&q=80",
+    "description": "Надежный кроссовер, зимняя резина в подарок."
+  }
+]

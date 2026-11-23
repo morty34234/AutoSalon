@@ -1,0 +1,15 @@
+version: '3.8'
+services:
+  backend:
+    build: ./server
+    ports:
+      - "3001:3001"
+    volumes:
+      - ./server/autosalon.db:/app/autosalon.db 
+
+  frontend:
+    build: ./client
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
