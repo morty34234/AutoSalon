@@ -1,10 +1,12 @@
-FROM node:22-alpine AS build
+# server/Dockerfile
+FROM node:22-alpine
+
+# Устанавливаем инструменты для сборки better-sqlite3
+RUN apk add --no-cache python3 make g++
+
 WORKDIR /app
 COPY package*.json ./
-RUN npm ci
+RUN npm ci --only=production
 COPY . .
-RUN npm run build
-
-FROM nginx:alpine
-COPY --from=build /app/dist /usr/share/nginx/html
-EXPOSE 80
+EXPOSE 3001
+CMD ["node", "index.js"]
