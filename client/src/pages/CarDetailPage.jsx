@@ -10,7 +10,6 @@ export default function CarDetailPage() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
 
-  // Состояние для формы
   const [name, setName] = useState('');
   const [phone, setPhone] = useState('');
   const [submitStatus, setSubmitStatus] = useState('idle'); // idle | loading | success | error
@@ -19,7 +18,7 @@ export default function CarDetailPage() {
     setLoading(true);
     fetchCarById(id)
       .then(setCar)
-      .catch((err) => setError(err.message))
+      .catch(() => setError(err.message))
       .finally(() => setLoading(false));
   }, [id]);
 

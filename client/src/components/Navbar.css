@@ -45,12 +45,10 @@
   font-weight: 600;
   background: #eff6ff;
 }
-/* Двухцветный логотип */
 .logo-text-accent {
   color: var(--primary);
-  margin-left: 2px; /* Небольшой отступ между словами, если нужно */
+  margin-left: 2px; 
 }
-/* Блок пользователя */
 .user-profile {
   display: flex;
   align-items: center;
