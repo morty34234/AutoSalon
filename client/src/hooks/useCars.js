@@ -5,7 +5,10 @@ export function useCars(filters = {}) {
   const [cars, setCars] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
+
+  // Выносим строку с фильтрами в отдельную переменную для линтера
   const filterString = JSON.stringify(filters);
+
   useEffect(() => {
     let cancelled = false;
     setLoading(true);
@@ -25,8 +28,7 @@ export function useCars(filters = {}) {
     return () => {
       cancelled = true;
     };
-  }, [filterString]);
-  [JSON.stringify(filters)]);
+  }, [filterString]); 
 
   return { cars, loading, error };
 }
