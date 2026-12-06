@@ -5,7 +5,7 @@ export function useCars(filters = {}) {
   const [cars, setCars] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
-
+  const filterString = JSON.stringify(filters);
   useEffect(() => {
     let cancelled = false;
     setLoading(true);
@@ -25,7 +25,8 @@ export function useCars(filters = {}) {
     return () => {
       cancelled = true;
     };
-  }, [JSON.stringify(filters)]);
+  }, [filterString]);
+  [JSON.stringify(filters)]);
 
   return { cars, loading, error };
 }

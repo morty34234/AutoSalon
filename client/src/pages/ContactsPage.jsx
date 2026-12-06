@@ -16,7 +16,7 @@ export default function ContactsPage() {
       setName('');
       setPhone('');
       setTimeout(() => setStatus('idle'), 5000);
-    } catch (error) {
+    } catch {
       setStatus('error');
     }
   };

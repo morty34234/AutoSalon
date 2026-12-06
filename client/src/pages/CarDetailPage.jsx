@@ -18,7 +18,7 @@ export default function CarDetailPage() {
     setLoading(true);
     fetchCarById(id)
       .then(setCar)
-      .catch(() => setError(err.message))
+      .catch((err) => setError(err.message))
       .finally(() => setLoading(false));
   }, [id]);
 
@@ -30,7 +30,7 @@ export default function CarDetailPage() {
       setSubmitStatus('success');
       setName('');
       setPhone('');
-    } catch (err) {
+    } catch {
       setSubmitStatus('error');
     }
   };
