@@ -1,4 +1,4 @@
-const API_URL = 'https://autosalon-0tx6.onrender.com';
+const API_URL = 'http://localhost:3001/api';
 
 // 1. Загрузка каталога
 export async function fetchCars(filters = {}) {
