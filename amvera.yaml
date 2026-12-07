@@ -5,8 +5,7 @@ meta:
     version: '22'
 
 build:
-  additionalCommands:
-    - cd server && npm install
+  additionalCommands: cd server && npm install
 
 run:
   scriptName: server/index.js
