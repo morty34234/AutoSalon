@@ -5,6 +5,7 @@ meta:
     version: '22'
 
 build:
+  skip: yes
   additionalCommands: cd server && npm install
 
 run:
