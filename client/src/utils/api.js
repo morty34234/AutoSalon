@@ -1,4 +1,4 @@
-const API_URL = 'http://localhost:3001/api';
+const API_URL = 'https://autopremium-salimovazat.msk1.amvera.tech/api';
 
 // 1. Загрузка каталога
 export async function fetchCars(filters = {}) {
