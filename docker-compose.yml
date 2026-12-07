@@ -1,4 +1,3 @@
-version: '3.8'
 services:
   backend:
     build: ./server
@@ -6,10 +5,12 @@ services:
       - "3001:3001"
     volumes:
       - ./server/autosalon.db:/app/autosalon.db 
-
+    restart: always
   frontend:
-    build: ./client
+    build: 
+      context: ./client
     ports:
-      - "80:80"
+      - "8080:80"
     depends_on:
       - backend
+    restart: always
